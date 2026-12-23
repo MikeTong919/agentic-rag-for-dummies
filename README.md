@@ -1,3 +1,5 @@
+> **Credit:** This repository is a copy of [GiovanniPasq/agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies). All credit for the original work goes to its authors and contributors.
+
 <p align="center">
   <img alt="Agentic RAG for Dummies Logo" src="assets/logo.png" width="350px">
 </p>
